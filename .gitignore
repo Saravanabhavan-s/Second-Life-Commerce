@@ -1,0 +1,48 @@
+# Dependency folders
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Local env files
+.env
+.env*.local
+backend/.env
+frontend/.env
+
+# Python caches and environments
+__pycache__/
+**/__pycache__/
+*.pyc
+.hypothesis/
+.pytest_cache/
+backend/.hypothesis/
+backend/.pytest_cache/
+vpath/
+venv/
+.venv/
+env/
+
+# Databases
+*.db
+backend/*.db
+second_life_commerce.db
+backend/second_life_commerce.db
+
+# Build and deployment folders
+.next/
+frontend/.next/
+out/
+frontend/out/
+build/
+dist/
+target/
+
+# Media Uploads (dev dynamic uploads)
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# IDEs and TS builds
+.vscode/
+.idea/
+.DS_Store
+*.tsbuildinfo
