@@ -18,6 +18,8 @@ services:
           name: second-life-frontend
           type: web
           property: url
+      - key: PYTHON_VERSION
+        value: 3.12.3
 
   # Frontend Next.js Web Service
   - type: web
